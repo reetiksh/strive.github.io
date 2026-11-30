@@ -5,5 +5,3 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.js-motion .reveal{opacity:1;transform:none}}
 
 .scene-fallback{inset:0;border:0;border-radius:0;box-shadow:none;transform:none;background:url(../assets/images/ribbon-fallback.svg) center/contain no-repeat}.nav-wishlist{position:relative}.product-info p,.metadata,.product-badge{font-size:12px}.field,.text-link,.quick-add,.nav-links{font-size:14px}.nav.scrolled{position:fixed;top:0;left:0;right:0;box-shadow:0 3px 20px #0002}.nav-placeholder{height:86px}@media(max-width:760px){.nav-placeholder{height:70px}.quick-add{font-size:12px}.metadata,.product-info p{font-size:12px}.product-badge{font-size:10px}.collection-copy .text-link{font-size:12px}}
-
-.availability{display:inline-block;background:var(--lime);color:var(--ink);padding:7px 12px;font-size:14px;font-weight:700;letter-spacing:.08em;margin-bottom:18px}button:disabled{cursor:default;transform:none}.quick-add:disabled{background:var(--lime);color:var(--ink)}.purchase-actions .btn:disabled{background:#353a34;color:var(--paper);border-color:#353a34}
